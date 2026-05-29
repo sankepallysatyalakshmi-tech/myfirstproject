@@ -1,0 +1,10 @@
+<template>
+    <lightning-card title="Contact Verification">
+        <lightning-input type="text" label="Search Keyword" value={searchKeyword} onchange={handleKeywordChange}></lightning-input>
+        <lightning-button label="Search" onclick={searchContacts}></lightning-button>
+        
+        <template if:true={contacts}>
+            <lightning-datatable key-field="Id" data={contacts} columns={columns} hide-checkbox-column=true></lightning-datatable>
+        </template>
+    </lightning-card>
+</template>
